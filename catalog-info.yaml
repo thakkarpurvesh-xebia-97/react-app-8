@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: react-app-8
+  description: This is a sample React application named react-app-8
+  annotations:
+    github.com/project-slug: thakkarpurvesh-xebia-97/react-app-8
+    backstage.io/techdocs-ref: dir:.
+spec:
+  type: website
+  owner: development
+  lifecycle: experimental

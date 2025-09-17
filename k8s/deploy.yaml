@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: react-app-8
+  labels:
+    app: react-app-8
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: react-app-8
+  template:
+    metadata:
+      labels:
+        app: react-app-8
+    spec:
+      containers:
+      - name: react-app-8
+        image: thakkarpurvesh/react-app-8:latest
+        ports:
+        - containerPort: 80
